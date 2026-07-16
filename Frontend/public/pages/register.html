@@ -1,0 +1,30 @@
+<div id="register" class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card p-4 shadow">
+                <h4 class="text-center">Register</h4>
+                <input type="text" id="name" class="form-control mb-2" placeholder="Enter Your Name">
+                <small class="text-danger" id="nameErr"></small>
+                <input type="date" id="dob" class="form-control mb-2" placeholder="Enter Your Date Of Birth">
+                <small class="text-danger" id="dobErr"></small>
+                <textarea id="address" class="form-control mb-2" placeholder="Enter Your Address"></textarea>
+                <small class="text-danger" id="addressErr"></small>
+                <input type="tel" id="phone" class="form-control mb-2" placeholder="Enter Your Phone Number">
+                <small class="text-danger" id="phoneErr"></small>
+                <select id="role" class="form-control mb-2">
+                    <option value="">Choose Role</option>
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+                <small class="text-danger" id="roleErr"></small>
+                <input type="email" id="email" class="form-control mb-2" placeholder="Enter Your Email">
+                <small class="text-danger" id="emailErr"></small>
+                <input type="password" id="password" class="form-control mb-2" placeholder="Enter Your Password">
+                <small class="text-danger" id="passwordErr"></small>
+                <button class="btn btn-danger w-100" onclick="register()">Register</button>
+                <p class="text-center mt-3">Already User?<a href="#" onclick="loadPage('login.html')">Login</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
